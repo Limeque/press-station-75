@@ -1,0 +1,33 @@
+content:
+  - name: articles
+    label: Blog articles
+    type: file
+    path: content/articles.json
+    list: true
+    fields:
+      - name: title
+        label: Article title
+        type: string
+        required: true
+      - name: slug
+        label: Web address ending
+        type: string
+        required: true
+        description: Use lowercase letters and hyphens, such as heist-basics.
+        pattern: '^[a-z0-9-]+$'
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: category
+        label: Section
+        type: string
+      - name: summary
+        label: Short preview
+        type: text
+      - name: body
+        label: Article text
+        type: rich-text
+        options:
+          html:
+            keep: [details, summary]
