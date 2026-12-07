@@ -1,0 +1,38 @@
+content:
+  - name: site-pages
+    type: group
+    label: Site pages
+    items:
+      - name: home
+        type: file
+        path: index.html
+      - name: about
+        type: file
+        path: about/index.html
+      - name: gta-6-cheats
+        type: file
+        path: gta-6/cheats/index.html
+      - name: gta-6-guide
+        type: file
+        path: gta-6/guide/index.html
+      - name: gta-6-chapter-1
+        type: file
+        path: gta-6/guide/chapter-1/index.html
+      - name: gta-6-chapter-2
+        type: file
+        path: gta-6/guide/chapter-2/index.html
+      - name: gta-6-chapter-3
+        type: file
+        path: gta-6/guide/chapter-3/index.html
+      - name: gta-6-chapter-4
+        type: file
+        path: gta-6/guide/chapter-4/index.html
+      - name: gta-6-chapter-5
+        type: file
+        path: gta-6/guide/chapter-5/index.html
+      - name: locker-codes
+        type: file
+        path: locker-codes/index.html
+      - name: plans
+        type: file
+        path: plans/index.html
