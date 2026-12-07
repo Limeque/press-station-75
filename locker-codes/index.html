@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search Press Station 75's game locker codes. Listings include platform, rewards, expiration dates, and sources.">
+  <meta name="theme-color" content="#101114"><title>Locker Codes — Press Station 75</title>
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Press Station 75 home"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="../gta-6/guide/index.html">GTA VI guide</a> <a href="../locker-codes/index.html" aria-current="page">Locker codes</a> <a href="../plans/index.html">ClipThat75</a> <a href="../about/index.html">About</a></nav>
+  </header>
+  <main id="main" class="page-wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Locker Codes</span></nav>
+    <section class="page-hero compact-hero"><p class="eyebrow">Codes desk · Community lists</p><h1>Locker codes</h1><p>Find a code, check its details, and follow the source. Listings are added only after verification.</p></section>
+
+    <section class="codes-toolbar" aria-label="Search and filter codes">
+      <label class="search-field"><span>Search codes</span><input id="search" type="search" placeholder="Game, reward, code, or platform" autocomplete="off"></label>
+      <label><span>Game</span><select id="game-filter"><option value="">All games</option></select></label>
+      <label><span>Platform</span><select id="platform-filter"><option value="">All platforms</option></select></label>
+      <label><span>Status</span><select id="status-filter"><option value="active">Active codes</option><option value="all">All statuses</option><option value="expired">Expired</option></select></label>
+    </section>
+    <div class="results-row"><p id="result-count" aria-live="polite">Loading codes…</p><p class="updated-note">Each listing includes its last-check date.</p></div>
+    <section id="code-results" class="code-grid" aria-label="Locker code listings"></section>
+    <section id="empty-state" class="empty-state" hidden><div class="empty-glyph" aria-hidden="true">PS</div><h2>No verified codes are posted yet</h2><p>The codes page is ready. Entries will appear here after the code, reward, platform, and source have been checked.</p><p class="empty-small">Want a code checked? Send the code, game, platform, and original source to the Press Station 75 editor before it is listed.</p></section>
+    <section class="verification-panel"><div><p class="eyebrow">Our listing standard</p><h2>What every code needs</h2></div><ul><li>Game and supported platform</li><li>Reward or unlock details</li><li>Source link and check date</li><li>Expiration date, when known</li></ul></section>
+    <section class="suggest-panel"><p class="eyebrow">Community tip line</p><h2>Suggest a code</h2><p>This static site can’t deliver submissions to an inbox yet. Prepare a clean suggestion draft here, then share it with the Press Station 75 editor.</p><form id="suggest-form" class="suggest-form"><label>Game<input name="Game" required maxlength="80" placeholder="Game title"></label><label>Code<input name="Code" required maxlength="120" placeholder="Enter the code"></label><label>Reward<input name="Reward" required maxlength="180" placeholder="What does it unlock?"></label><label>Platform<input name="Platform" required maxlength="100" placeholder="PlayStation, Xbox, PC…"></label><label>Source link<input name="Source" type="url" maxlength="500" placeholder="https://…"></label><label>Expiration date, if known<input name="Expiration" type="date"></label><button class="button button-red" type="submit">Prepare suggestion</button></form><div id="suggest-result" class="suggest-result" hidden><label>Suggestion draft<textarea id="suggest-output" readonly rows="7"></textarea></label><a id="suggest-download" class="text-link" download="press-station-code-suggestion.txt">Download suggestion draft ↗</a></div></section>
+    <section class="related-links"><p class="eyebrow">Also at the station</p><a href="../gta-6/guide/index.html">GTA 6 guide</a><a href="../gta-6/cheats/index.html">GTA 6 cheats</a><a href="../gta-6/secrets/index.html">GTA 6 secrets</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-small" href="../index.html"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a><p>Codes are time-sensitive. Check the source before redeeming.</p><a href="../index.html">Home</a><a href="../about/index.html">About &amp; site use</a></footer>
+  <script src="../assets/js/codes-data.js"></script><script src="../assets/js/locker-codes.js"></script><script src="../assets/js/suggest-code.js"></script>
+</body>
+</html>
