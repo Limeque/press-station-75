@@ -39,3 +39,5 @@ body { background: #101114; }
 
 .mission { margin-left: clamp(.25rem, 2vw, 1.4rem); }
 .mission small { color: var(--muted); margin-left: .45rem; }
+
+.house-repair { border-left: 4px solid var(--red); }
