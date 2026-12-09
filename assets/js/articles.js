@@ -2,7 +2,9 @@
   const list = document.querySelector("#article-list");
   const article = document.querySelector("#article-body");
   const title = document.querySelector("#article-title");
-  const dataUrl = new URL("../content/articles.json", document.currentScript.src);
+  // Resolve the shared article feed from the current page (both article
+  // index and reader live one directory below the site root).
+  const dataUrl = new URL("../content/articles.json", location.href);
 
   function inline(text) {
     return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
