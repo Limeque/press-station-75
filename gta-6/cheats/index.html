@@ -1,5 +1,166 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A separate GTA 6 cheats reference page from Press Station 75. Entries will be posted after verification."><meta name="theme-color" content="#101114"><title>GTA 6 Cheats — Press Station 75</title><link rel="stylesheet" href="../../assets/css/site.css"></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="../../index.html" aria-label="Press Station 75 home"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a><nav class="site-nav" aria-label="Main navigation"><a href="../../gta-6/guide/index.html">Leonida guide</a> <a href="../../articles/index.html">Articles</a> <a href="../../locker-codes/index.html">Locker codes</a> <a href="../../plans/index.html">ClipThat75</a> <a href="../../about/index.html">About</a></nav></header>
-<main id="main" class="page-wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../guide/index.html">GTA 6 Guide</a><span aria-hidden="true">/</span><span>Cheats</span></nav><section class="page-hero compact-hero"><p class="eyebrow">GTA 6 · Reference</p><h1>Cheats</h1><p>A dedicated page for cheat inputs, effects, and platform details—organized separately from the walkthrough.</p></section><article class="article-shell"><h2>Before you use a cheat</h2><p>Finish the main story to unlock cheats. Make a manual save first. Activating cheats disables saving and achievements for that session. Reload your save to resume normal play.</p><details><summary>Reveal the weather command</summary><p>To cycle the weather, enter ↓ → ↑ ↓ → ↑ → on the directional pad once the command is available.</p></details><p><a class="text-link" href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/">Source and unlock conditions · PC Gamer</a></p></article><section class="related-links"><p class="eyebrow">Continue reading</p><a href="../guide/index.html">Back to the GTA 6 guide</a><a href="../secrets/index.html">Secrets & Easter eggs</a><a href="../../locker-codes/index.html">Locker codes</a></section></main>
-<footer class="site-footer"><a class="brand brand-small" href="../../index.html"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a><p>Cheats will be marked by platform and source.</p><a href="../guide/index.html">Guide</a><a href="../../about/index.html">About &amp; site use</a></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A searchable GTA 6 cheat sheet with all 61 reported D-pad inputs, unlock requirements, and spoiler-light explanations.">
+<meta name="theme-color" content="#101114">
+<title>GTA 6 Cheats — Press Station 75</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<style>
+.cheat-intro{max-width:850px;color:var(--muted)}
+.cheat-toolbar{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,.45fr);gap:.8rem;margin:1.4rem 0}
+.cheat-toolbar input,.cheat-toolbar select{width:100%;min-height:48px;padding:.7rem .85rem;color:var(--ink);background:#191a1f;border:1px solid #55565c;border-radius:3px}
+.cheat-count{margin:.1rem 0 .7rem;color:var(--muted);font-size:.86rem}
+.cheat-table-wrap{overflow-x:auto;border:1px solid var(--line);background:#15161a}
+.cheat-table{width:100%;min-width:790px;border-collapse:collapse;text-align:left}
+.cheat-table th{position:sticky;top:0;background:#222329;color:#e8e6ea;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.cheat-table th,.cheat-table td{padding:.8rem .9rem;border-bottom:1px solid #35363d;vertical-align:top}
+.cheat-table td{font-size:.88rem}
+.cheat-table tr:last-child td{border-bottom:0}
+.cheat-name{font-weight:800;color:#fff}
+.cheat-category{display:block;margin-top:.16rem;color:#ff697d;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.cheat-input{display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.cheat-input code{font:700 .88rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;color:#f7f5f2}
+.copy-cheat{min-width:40px;min-height:34px;padding:.25rem .45rem;border:1px solid #55565c;border-radius:3px;background:#202127;color:#fff;font-size:.72rem;font-weight:800;cursor:pointer}
+.copy-cheat:hover,.copy-cheat:focus-visible{border-color:var(--red);outline:2px solid #e51e3680}
+.cheat-sources{display:flex;gap:.7rem 1.3rem;flex-wrap:wrap;margin-top:1rem}
+.cheat-sources a{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px;font-size:.84rem;font-weight:800}
+.cheat-notes{border-left:3px solid var(--red);padding:.1rem 0 .1rem 1rem;color:var(--muted)}
+.cheat-notes strong{color:var(--ink)}
+.cheat-explain{margin:2.5rem 0}
+.cheat-explain h2{margin:.1rem 0;font:800 2.2rem/1 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase}
+.cheat-explain h3{margin:1.4rem 0 .35rem;font:800 1.45rem/1.1 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase}
+.cheat-explain p,.cheat-explain li{color:var(--muted)}
+.cheat-explain details{border-top:1px solid var(--line);padding:.8rem 0}
+.cheat-explain summary{font-weight:800;cursor:pointer}
+.cheat-explain details p{margin:.55rem 0}
+@media(max-width:560px){.cheat-toolbar{grid-template-columns:1fr}.cheat-table th,.cheat-table td{padding:.68rem}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../../index.html" aria-label="Press Station 75 home"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a>
+  <nav class="site-nav" aria-label="Main navigation"><a href="../../gta-6/guide/index.html">Leonida guide</a> <a href="../../articles/index.html">Articles</a> <a href="../../locker-codes/index.html">Locker codes</a> <a href="../../plans/index.html">ClipThat75</a> <a href="../../about/index.html">About</a></nav>
+</header>
+<main id="main" class="page-wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true"> / </span><a href="../guide/index.html">GTA 6 Guide</a><span aria-hidden="true"> / </span><span>Cheats</span></nav>
+  <section class="page-hero compact-hero"><p class="eyebrow">GTA VI · Quick reference</p><h1>Button cheats</h1><p class="cheat-intro">All 61 reported D-pad combinations in one searchable list, with the unlock task beside each one. The same D-pad sequence is reported for PS5 and Xbox Series X|S; the shoulder-button step differs.</p></section>
+  <section aria-labelledby="list-title">
+    <h2 id="list-title" class="eyebrow">The quick list · 61 cheats</h2>
+    <div class="cheat-toolbar"><label><span class="eyebrow">Find a cheat</span><input id="cheat-search" type="search" placeholder="Name, button sequence, or unlock task" autocomplete="off"></label><label><span class="eyebrow">Show category</span><select id="cheat-category"><option value="all">All categories</option><option>Player</option><option>Combat</option><option>Vehicle spawn</option><option>Environment</option><option>Screen filter</option></select></label></div>
+    <p id="cheat-count" class="cheat-count" aria-live="polite">Loading the list…</p>
+    <div class="cheat-table-wrap" tabindex="0" aria-label="Scrollable list of GTA 6 cheat codes">
+      <table class="cheat-table"><thead><tr><th scope="col">Cheat</th><th scope="col">D-pad buttons</th><th scope="col">Unlock requirement</th></tr></thead><tbody id="cheat-rows"></tbody></table>
+    </div>
+    <p class="cheat-count">Use the copy button beside any sequence. “Check in game” marks an unlock detail that current guides do not agree on or have not confirmed.</p>
+  </section>
+
+  <section class="cheat-explain article-shell" aria-labelledby="how-title">
+    <p class="eyebrow">After the button list</p><h2 id="how-title">How to use the codes</h2>
+    <ol><li>Finish the main story. The Cheats list is reported to appear under <strong>Progress → Cheats</strong> after the credits.</li><li>Complete that cheat’s own challenge. A correct sequence does nothing while the cheat is locked.</li><li>In free roam, press <strong>Up</strong> on the D-pad to open the phone. Hold <strong>L1</strong> and press <strong>R1</strong> on PlayStation, or hold <strong>LB</strong> and press <strong>RB</strong> on Xbox.</li><li>Enter the D-pad sequence shown above.</li></ol>
+    <p><strong>Save first.</strong> Guides report that activating a cheat disables saving and trophies or achievements for that session. Reload your manual save when you want normal saving again. Phone-number cheats from older GTA games are not listed here.</p>
+    <h3>What the five groups do</h3>
+    <ul><li><strong>Player:</strong> cash, wanted heat, focus, fall protection, parachute, armor, and vehicle repair or boost effects.</li><li><strong>Combat:</strong> ammunition and weapon loadouts, plus explosive or force effects.</li><li><strong>Vehicle spawn:</strong> call in named cars, bikes, aircraft, boats, and other rides.</li><li><strong>Environment:</strong> move or pause the time of day and cycle weather.</li><li><strong>Screen filter:</strong> apply visual looks such as Golden Hour, Videotape, Pixel Art, or Hellscape.</li></ul>
+    <h3>Unlock details that need an in-game check</h3>
+    <p>Rockstar has not published an official cheat-code list. Most entries and challenge descriptions below come from published walkthroughs, so use the in-game Progress → Cheats menu as the final check.</p>
+    <ul><li><strong>$250,000:</strong> PowerPyx lists finishing the story; another published list says to make $250,000 from fenced goods. The button sequence agrees, but confirm the displayed challenge in your save.</li><li><strong>Max Ammo:</strong> PowerPyx says 25 bronze medals at shooting ranges; PC Gamer says 20. The list uses the PowerPyx figure and calls out the conflict here.</li><li><strong>MTL Pumper:</strong> the input is published, but PowerPyx leaves its unlock requirement unknown. Check its entry in the in-game menu.</li><li><strong>Names vary slightly:</strong> guides use different spellings for some vehicle or location names. The code itself is listed as a D-pad sequence, not an official Rockstar command.</li></ul>
+    <h3>Sources</h3>
+    <p>Sequences and most challenge descriptions: <a class="text-link" href="https://www.powerpyx.com/gta-6-all-cheats">PowerPyx · all 61 cheats</a>. Cross-checks and unlock context: <a class="text-link" href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/">PC Gamer</a>, <a class="text-link" href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-guides-walkthroughs/">GamesRadar+ guide hub</a>, and <a class="text-link" href="https://www.ign.com/wikis/gta-6/Cheats">IGN GTA 6 cheats wiki</a>. Checked December 9, 2026. External pages may contain story spoilers.</p>
+  </section>
+  <section class="related-links"><p class="eyebrow">Continue reading</p><a href="../guide/index.html">Back to the GTA 6 guide</a><a href="../secrets/index.html">Secrets & Easter eggs</a><a href="../../articles/read.html?post=vice-city-criminal-playbook">The new-player Leonida playbook</a><a href="../../locker-codes/index.html">Locker codes</a></section>
+</main>
+<footer class="site-footer"><a class="brand brand-small" href="../../index.html"><span class="brand-mark">PS<span>75</span></span><span class="brand-name">PRESS STATION <b>75</b></span></a><p>Independent guide. Not affiliated with Rockstar Games.</p><a href="../guide/index.html">Guide</a><a href="../../about/index.html">About &amp; site use</a></footer>
+<script>
+const cheats = [
+  ["$250,000","Player","↑ → ↓ ← ↑ ← ↓ →","Finish the story (another guide says earn $250,000 from fenced goods; check in game)."],
+  ["Drunk","Player","↑ ← → ↑ ↑ ← → ↑ ← →","Spend $2,500 on alcohol."],
+  ["Raise Heat Level","Player","← ↓ → ↓ ↑ ↓ ↑","Lose a 3-star wanted level 25 times."],
+  ["Raise Wanted Level","Player","← ↓ → ↓ ↑ → ↑","Lose a 3-star wanted level 50 times."],
+  ["Unlimited Focus","Player","↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →","Finish the story."],
+  ["No Fall Damage","Player","↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓","Survive a 40-foot freefall 20 times."],
+  ["Parachute","Player","→ ↑ ← ↑ → ↑ ← ↑ →","Complete 50 skydives or base jumps from 300 feet or higher."],
+  ["Body Armor","Player","↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓","Complete 100 workouts."],
+  ["Repair Vehicle","Player","→ ↓ ↓ → ↓ → → ↓","Place 1st in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway."],
+  ["Unlimited Nitrous","Player","→ ↓ ↓ → ↓ → → ←","Complete 50 stunt jumps."],
+  ["Max Ammo","Combat","↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←","Win 25 bronze-or-better shooting-range medals (PC Gamer reports 20; check in game)."],
+  ["Infinite Ammo","Combat","↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓","Win 25 silver-or-better shooting-range medals."],
+  ["No Reload","Combat","↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑","Win 25 gold shooting-range medals."],
+  ["All Explosive Weapons","Combat","→ ↑ ← ↑ → ↑ ← ↑ ←","Throw 100 grenades."],
+  ["Incendiary Ammo","Combat","↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓","Burn 100 enemies with fire damage."],
+  ["Exploding Bottles","Combat","↓ ↑ ← ← → ↓ ↓ ↑ ←","Throw 100 Molotovs."],
+  ["Explosive Shotgun","Combat","↓ ↑ → ↓ ← ↓ ↑ → ↓ ←","Hit 100 enemies with explosive damage."],
+  ["Hauners H-AT","Combat","→ ↑ ← ↑ → ↑ ← ↑ ↑","Blow up 100 vehicles."],
+  ["Attack Force","Combat","↓ ↑ ← ← → ↓ ↓ ↑ ↓","Finish the story."],
+  ["Exploding Balls","Combat","↓ ↑ ← ← → ↓ ↓ ↑ →","Hit 20 enemies with explosive damage."],
+  ["Vehicle Force","Combat","↓ ↑ ← ← → ↓ ← ↑ ↓","Kill 25 enemies with a vehicle."],
+  ["Maibatsu Boomazoom","Vehicle spawn","← ↑ → ↓ ← ← ↑ ←","Complete 5 shopping challenges."],
+  ["MTL Pumper","Vehicle spawn","← ↑ → ↓ ← → → ↑","Unlock requirement not confirmed; check Progress → Cheats."],
+  ["HVY Bulldozer","Vehicle spawn","← ↑ → ↓ ← → → ↓","Discover the HVY Bulldozer in the Progress menu."],
+  ["Interstate Ambulance","Vehicle spawn","← ↑ → ↓ ← → → →","Discover the Interstate Ambulance in the Progress menu."],
+  ["Airboat 09","Vehicle spawn","← ↑ → ↓ ← ↓ ↑ →","Complete 5 survival challenges."],
+  ["Bravado Banshee","Vehicle spawn","← ↑ → ↓ ← → ↑ ←","Complete all combat challenges."],
+  ["Tuff BMX","Vehicle spawn","← ↑ → ↓ ← ← ↑ →","Complete 5 fitness challenges."],
+  ["Nagasaki Carbon RS","Vehicle spawn","← ↑ → ↓ ← ← ↑ ↑","Complete all exploration challenges."],
+  ["’65 Vapid Dominator","Vehicle spawn","← ↑ → ↓ ← → ← →","Complete all fitness challenges."],
+  ["Progen Emerus","Vehicle spawn","← ↑ → ↓ ← → ↑ →","Complete all vehicle challenges."],
+  ["Inflatable Flamingo","Vehicle spawn","← ↑ → ↓ ← ↓ ↑ ↓","Destroy 50 cocaine flamingos."],
+  ["Vapid Stanier G2 Taxi","Vehicle spawn","← ↑ → ↓ ← → → ←","Complete 5 sports challenges."],
+  ["Hauners P-996 Lazer","Vehicle spawn","← ↑ → ↓ ← ↑ ↑ ↓","Complete all challenges."],
+  ["Lapwing Mallard","Vehicle spawn","← ↑ → ↓ ← ↑ ↑ ↑","Complete 5 vehicle challenges."],
+  ["Brimstone Golfer","Vehicle spawn","← ↑ → ↓ ← → ↑ ↓","Complete all sports challenges."],
+  ["Hauners Rhino Tank","Vehicle spawn","← ↑ → ↓ ← → ← ↑","Complete all survival challenges."],
+  ["Maibatsu Sanchez","Vehicle spawn","← ↑ → ↓ ← ← → ↑","Complete 5 criminal challenges."],
+  ["Nagasaki Sea Sparrow","Vehicle spawn","← ↑ → ↓ ← ↑ ↑ →","Complete 5 exploration challenges."],
+  ["Speeder 700 GT","Vehicle spawn","← ↑ → ↓ ← ↓ ↑ ↑","Complete 5 combat challenges."],
+  ["Truffade Thrax","Vehicle spawn","← ↑ → ↓ ← → ↑ ↑","Complete all shopping challenges."],
+  ["Western Zombie Bobber","Vehicle spawn","← ↑ → ↓ ← ← ↑ ↓","Complete all criminal challenges."],
+  ["Move Time Forward","Environment","↓ → ↑ ↓ → ↑ ↑","Find 10 collectible watches."],
+  ["Pause Time of Day","Environment","↓ → ↑ ↓ → ↑ ←","Find 20 collectible watches."],
+  ["Cycle Weather","Environment","↓ → ↑ ↓ → ↑ →","Finish the story."],
+  ["Golden Hour","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↑ ↑","Spend 4 hours holding hands."],
+  ["Powdered Sugar","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↑ →","Scan all space debris with WAiNK."],
+  ["Pinhole","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↑ ↓","Clear 25 gang operations with your partner."],
+  ["Neon Jungle","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↑ ←","Discover all 16 Girlypop vehicles."],
+  ["Yesteryear","Screen filter","↓ ↓ ↑ → → ↑ ← ← → ↑","Discover the Ridgeway (spelling varies between guides)."],
+  ["Cataclysm","Screen filter","↓ ↓ ↑ → → ↑ ← ← → →","Discover Martha’s Vamos in the Progress menu."],
+  ["Videotape","Screen filter","↓ ↓ ↑ → → ↑ ← ← → ↓","Complete 50 activities with your partner."],
+  ["Dark Mirror","Screen filter","↓ ↓ ↑ → → ↑ ← ← → ←","Make $500,000 selling vehicles."],
+  ["Migraine","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↓ ↑","Survive 6 minutes with a 6-star wanted level."],
+  ["Dollhouse","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↓ →","Spend 8 hours with your partner."],
+  ["Bubblegum","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↓ ↓","Find all 24 Vice City Flamingo collectible cards."],
+  ["Fast Forward","Screen filter","↓ ↓ ↑ → → ↑ ← ← ↓ ←","Complete 50 meditations."],
+  ["Fisheye","Screen filter","↓ ↓ ↑ → → ↑ ← ← ← ↑","Catch 100 fish."],
+  ["Faded Glory","Screen filter","↓ ↓ ↑ → → ↑ ← ← ← →","Rob 50 stores with your partner."],
+  ["Pixel Art","Screen filter","↓ ↓ ↑ → → ↑ ← ← ← ↓","Make $250,000 selling collectibles."],
+  ["Hellscape","Screen filter","↓ ↓ ↑ → → ↑ ← ← ← ←","Steal 100 police vehicles."]
+];
+const tbody = document.getElementById('cheat-rows');
+const search = document.getElementById('cheat-search');
+const category = document.getElementById('cheat-category');
+const count = document.getElementById('cheat-count');
+function renderCheats(){
+  const term = search.value.trim().toLowerCase();
+  const group = category.value;
+  const shown = cheats.filter(([name,type,combo,unlock]) => (group === 'all' || type === group) && (!term || `${name} ${type} ${combo} ${unlock}`.toLowerCase().includes(term)));
+  tbody.replaceChildren();
+  for (const [name,type,combo,unlock] of shown){
+    const row = document.createElement('tr');
+    const title = document.createElement('td');
+    const bold = document.createElement('span'); bold.className = 'cheat-name'; bold.textContent = name;
+    const tag = document.createElement('span'); tag.className = 'cheat-category'; tag.textContent = type;
+    title.append(bold,tag);
+    const input = document.createElement('td'); input.className = 'cheat-input';
+    const code = document.createElement('code'); code.textContent = combo;
+    const copy = document.createElement('button'); copy.type = 'button'; copy.className = 'copy-cheat'; copy.textContent = 'Copy'; copy.setAttribute('aria-label',`Copy ${name} D-pad sequence`); copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(combo);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy',1300)}catch{copy.textContent='Select arrows';}});
+    input.append(code,copy);
+    const req = document.createElement('td'); req.textContent = unlock;
+    row.append(title,input,req); tbody.append(row);
+  }
+  count.textContent = `Showing ${shown.length} of ${cheats.length} cheat entries`;
+}
+search.addEventListener('input',renderCheats); category.addEventListener('change',renderCheats); renderCheats();
+</script>
+</body>
+</html>

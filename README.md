@@ -7,7 +7,7 @@ A standalone, static multi-page gaming publication designed for GitHub Pages. It
 - `index.html` — home page
 - `locker-codes/index.html` — searchable/filterable community code directory
 - `gta-6/guide/index.html` — five chapter checklists with optional cutoff and transition details
-- `gta-6/cheats/index.html` — separate cheats page
+- `gta-6/cheats/index.html` — searchable reference to all 61 reported D-pad cheats, with unlock requirements and explanations after the quick list
 - `gta-6/secrets/index.html` — separate spoiler-marked secrets page
 - `articles/index.html` — editable article index
 - `articles/read.html` — shared article reader
