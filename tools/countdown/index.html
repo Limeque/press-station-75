@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><title>Countdown</title><style>*{box-sizing:border-box}body{margin:0;color:#ffdc51;font:bold 7.5vw system-ui,sans-serif;font-variant-numeric:tabular-nums}div{background:#211c34;border:0.5vw solid #ffdb49;border-radius:5vw;height:15vw;display:flex;justify-content:space-evenly;align-items:center}span{font-size:5.6vw;color:#fff6d5}</style><div><span>COUNTDOWN</span><b></b></div><script>
+const [stamp,label]=location.hash.slice(1).split('~');const end=Number(stamp)*1000;if(label)document.querySelector('span').textContent=decodeURIComponent(label).slice(0,10);
+function tick(){let t=Math.max(0,Math.ceil((end-Date.now())/1000)),z=n=>String(Math.floor(n)%60).padStart(2,'0');document.querySelector('b').textContent=t?Math.floor(t/86400)+'d '+String(Math.floor(t/3600)%24).padStart(2,'0')+':'+z(t/60)+':'+z(t):'TIME UP'}
+tick();setInterval(tick,1000)
+</script>
