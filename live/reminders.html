@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BlameLimeque • Live reminders</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;background:transparent;color:#fff;font-family:system-ui,-apple-system,sans-serif}
+#card{--pop:#c7fc5f;position:relative;display:flex;align-items:center;width:94vw;height:17vw;margin:3vw 3vw 0;border: .24vw solid #ffffff46;border-radius:10vw;background:linear-gradient(108deg,#222133 0,#13131df7 60%,#222031fa);box-shadow:0 .65vw 0 #050509a6,0 1vw 1.9vw #05050936;isolation:isolate;animation:arrive .52s both cubic-bezier(.2,.86,.28,1.16)}
+#card.out{animation:depart .45s both ease-in}#card.off{visibility:hidden}
+#face{width:20vw;height:20vw;flex:none;margin-left:-1.2vw;margin-right:1.4vw;filter:drop-shadow(0 .65vw .1vw #06061182);animation:nod 4s infinite ease-in-out;transform-origin:50% 65%}
+#eyes{transform-origin:50px 55px;animation:blink 5s infinite}
+#copy{flex:1;min-width:0}#brand{display:flex;align-items:center;gap:1vw;letter-spacing:.23vw;font-size:1.85vw;font-weight:800;color:var(--pop)}
+#brand:before{content:'';background:var(--pop);width:1.18vw;height:1.18vw;border-radius:100%;box-shadow:0 0 1.3vw var(--pop)}
+#message{font-size:5.25vw;font-weight:850;letter-spacing:-.19vw;line-height:1.25;white-space:nowrap}
+#message em{font-style:normal;color:var(--pop)}#badge{width:11vw;flex:none;margin-right:3.1vw;animation:beat 2.2s infinite ease-in-out}
+#meter{position:absolute;bottom:.54vw;left:21vw;height:.36vw;width:58vw;background:#ffffff21;border-radius:1vw;overflow:hidden}
+#bar{width:100%;height:100%;background:var(--pop);transform-origin:left}
+@keyframes arrive{from{opacity:0;transform:translateX(-7vw) scale(.91)}to{opacity:1;transform:none}}
+@keyframes depart{to{opacity:0;transform:translateY(2vw) scale(.94)}}
+@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.05)}}
+@keyframes nod{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(4deg) translateY(-.45vw)}}
+@keyframes beat{0%,55%,85%,100%{transform:scale(1)}65%{transform:scale(1.1) rotate(-6deg)}75%{transform:scale(.97)}}
+@keyframes timer{to{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div id="card">
+<svg id="face" viewBox="0 0 100 100" aria-hidden="true">
+<path d="M50 18Q55 0 83 6Q77 24 50 18Z" fill="#6de6a0" stroke="#11111b" stroke-width="3.6"/>
+<path d="M47 21Q46 14 39 8" stroke="#11111b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="50" cy="55" r="40" fill="#79c83e" stroke="#0f101b" stroke-width="4"/>
+<circle cx="50" cy="53" r="36" fill="#c8fc54"/><path d="M27 39Q32 29 43 28" stroke="#f7ffbb" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M10 54C9 0 90 0 90 54" fill="none" stroke="#141420" stroke-width="9"/><path d="M10 54C9 0 90 0 90 54" fill="none" stroke="#c3a1ff" stroke-width="4"/>
+<g fill="#a87bfc" stroke="#141420" stroke-width="4"><rect x="4" y="45" width="15" height="28" rx="7"/><rect x="81" y="45" width="15" height="28" rx="7"/></g>
+<g id="eyes" fill="#151424"><ellipse cx="37" cy="53" rx="4.2" ry="7"/><ellipse cx="63" cy="53" rx="4.2" ry="7"/></g>
+<path d="M41 65Q50 77 59 65" stroke="#171423" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M27 63h5M68 63h5" stroke="#ff957c" stroke-width="5" stroke-linecap="round"/>
+</svg>
+<div id="copy"><div id="brand">BLAMELIMEQUE</div><div id="message">Be kind <em>today</em></div></div>
+<svg id="badge" viewBox="0 0 100 100" aria-hidden="true"><path fill="var(--pop)" d="M46 86C35 76 7 55 7 34C7 13 32 7 46 25C61 7 85 13 85 34C85 55 58 76 46 86Z"/><path d="M20 37q0-10 9-10" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/><path fill="white" d="M84 0L88 12 100 16 88 20 84 32 80 20 68 16 80 12ZM82 62L85 70 94 73 85 76 82 85 79 76 70 73 79 70Z"/></svg>
+<div id="meter"><div id="bar"></div></div></div>
+<script>
+const lines=[
+['Be kind ','today',0],['Appreciate u ','chillin’ with me',2],['Tap twice to ','like the LIVE',1],['Thanks for ','the view',3],['Don’t forget your ','daily Heart Me',1,'gift'],['Lurkers are ','welcome here',2],['Follow for ','the next LIVE',0],['Take a sip ','of water',3],['Drop a ','GG for the squad',2],['Glad you’re ','here',0],['Like & follow ','if you’re vibin’',1],['Show love ','to the new folks',3]];
+const opts=new URLSearchParams(location.search),demo=opts.has('preview'),loop=opts.has('loop'),colors=['#c7fc5f','#ff98bf','#c9afff','#83e8ff'],messages=lines.filter(x=>!opts.has('nogifts')||!x[3]);
+const card=document.querySelector('#card'),msg=document.querySelector('#message'),bar=document.querySelector('#bar');
+let index=0;
+function fit(){let size=5.25;msg.style.fontSize=size+'vw';while(msg.scrollWidth>msg.clientWidth&&size>2.6){size-=.1;msg.style.fontSize=size+'vw'}}
+function display(){
+ const [a,b,c]=messages[index++%messages.length],em=document.createElement('em');em.textContent=b;msg.replaceChildren(a,em);card.style.setProperty('--pop',colors[c]);card.className='';fit();
+ const time=demo?3500:10000;bar.style.animation='none';void bar.offsetWidth;bar.style.animation='timer '+time+'ms linear forwards';
+ setTimeout(()=>{card.className='out';setTimeout(()=>{card.className='off';setTimeout(display,demo||loop?100:34550)},450)},time)
+}
+addEventListener('resize',fit);display()
+</script></body></html>
