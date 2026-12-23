@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Press Station 75 • Stream coaching strip</title>
 <style>*{box-sizing:border-box}body{margin:0;background:transparent;color:white;font:600 clamp(14px,3.7vw,37px)/1.18 system-ui}div{border-left:.23em solid #c7fa70;border-radius:.35em;background:#101114ef;padding:.45em .65em;width:100%;max-width:1000px}b{display:block;font-size:.63em;color:#c7fa70;letter-spacing:.1em;margin-bottom:.25em}</style>
-<div><b id="tag">PS75 / READ THE FIGHT</b><span id="tip">Down two? Save your ult and regroup unless you must touch.</span></div>
+<div><b id="tag">PS75 / READ THE FIGHT</b><span id="tip">Down two with time left, save your ult and regroup.</span></div>
 <script>
-const tips=[['READ THE FIGHT','Down two? Save your ult and regroup unless you must touch.'],['PEEL','Diver on support? Turn, help, then look forward again.'],['POSITION','Can you reach cover and still see your team?'],['CHAT CALL','What would you do here? Push, peel or reset?'],['OVERTIME','Who can touch first? Call the next player in.'],['REPLAY','Where was the last safe corner before that death?']];
+const tips=[['READ THE FIGHT','Down two with time left, save your ult and regroup.'],['PEEL','Turn to help your support, then return to the front.'],['POSITION','Stay a step from cover with an ally in sight.'],['ROCKET','Hide the revive beacon and move it as the team advances.'],['OVERTIME','Rotate who contests so the team can stay in reach.'],['MANTIS','Save sleep for the dive. Call the target when it lands.']];
 let i=0;function paint(){document.getElementById('tag').textContent='PS75 / '+tips[i][0];document.getElementById('tip').textContent=tips[i][1]}
-if(location.hash==='#chat'){i=3;paint()}else setInterval(()=>{i=(i+1)%tips.length;paint()},30000);
+setInterval(()=>{i=(i+1)%tips.length;paint()},30000);
 </script></html>
